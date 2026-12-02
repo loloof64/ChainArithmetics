@@ -2,9 +2,8 @@ import 'package:chain_arithmetics/gen/strings.g.dart';
 import 'package:chain_arithmetics/pages/guess_operators/home.dart';
 import 'package:chain_arithmetics/pages/operations/home.dart';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
-import 'package:flutter_localizations/flutter_localizations.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();

@@ -1,7 +1,7 @@
 import 'package:chain_arithmetics/gen/strings.g.dart';
 import 'package:chain_arithmetics/pages/guess_operators/one_hundred_questions.dart';
 import 'package:chain_arithmetics/pages/guess_operators/thirty_questions.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class GuessOperatorHomePage extends StatelessWidget {
   const GuessOperatorHomePage({super.key});

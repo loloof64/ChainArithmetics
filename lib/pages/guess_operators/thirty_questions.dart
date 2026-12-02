@@ -1,6 +1,6 @@
 import 'package:chain_arithmetics/gen/strings.g.dart';
 import 'package:chain_arithmetics/widgets/exercise_session/exercise_session.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class ThirtyQuestionsGuessOperatorsPage extends StatelessWidget {
   const ThirtyQuestionsGuessOperatorsPage({super.key});

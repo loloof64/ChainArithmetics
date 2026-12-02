@@ -1,5 +1,5 @@
 import 'package:chain_arithmetics/core/generators/common.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 const commonFontSize = 60.0;
 const commonFontWeight = 900;

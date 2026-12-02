@@ -15,7 +15,7 @@ import 'package:chain_arithmetics/widgets/exercise_session/guess_operator_answer
 import 'package:chain_arithmetics/widgets/exercise_session/operation_answer.dart';
 import 'package:chain_arithmetics/widgets/exercise_session/operator_keyboard.dart';
 import 'package:chain_arithmetics/widgets/exercise_session/questions_buffer.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 enum Mode { oneMinute, questionsCount100 }
 

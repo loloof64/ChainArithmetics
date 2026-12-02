@@ -1,6 +1,6 @@
 import 'package:chain_arithmetics/core/generators/common.dart';
 import 'package:chain_arithmetics/widgets/constants.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class QuestionWidget extends StatelessWidget {
   final Question relatedQuestion;

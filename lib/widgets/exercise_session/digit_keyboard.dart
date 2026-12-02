@@ -1,5 +1,5 @@
 import 'package:chain_arithmetics/widgets/constants.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class DigitalKeyboardWidget extends StatelessWidget {
   final void Function(int digit) insertDigit;

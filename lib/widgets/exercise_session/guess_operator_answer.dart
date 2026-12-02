@@ -1,6 +1,6 @@
 import 'package:chain_arithmetics/core/generators/guess_operators/guess_operator.dart';
 import 'package:chain_arithmetics/widgets/constants.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class GuessOperatorAnswerWidget extends StatelessWidget {
   final GuessOperator guessOperator;

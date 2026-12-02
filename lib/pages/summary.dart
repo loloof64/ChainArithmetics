@@ -6,7 +6,7 @@ import 'package:chain_arithmetics/widgets/constants.dart';
 import 'package:chain_arithmetics/widgets/exercise_session/exercise_session.dart';
 import 'package:chain_arithmetics/widgets/exercise_session/guess_operator_answer.dart';
 import 'package:chain_arithmetics/widgets/exercise_session/operation_answer.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class SummaryPage extends StatelessWidget {
   final int lastTimeStateSeconds;

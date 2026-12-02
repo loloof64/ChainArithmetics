@@ -1,7 +1,7 @@
 import 'package:chain_arithmetics/gen/strings.g.dart';
 import 'package:chain_arithmetics/pages/operations/one_hundred_questions.dart';
 import 'package:chain_arithmetics/pages/operations/thirty_questions.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class StandardExercisesHomePage extends StatelessWidget {
   const StandardExercisesHomePage({super.key});

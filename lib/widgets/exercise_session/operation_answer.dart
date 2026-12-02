@@ -1,6 +1,6 @@
 import 'package:chain_arithmetics/core/generators/operations/operation.dart';
 import 'package:chain_arithmetics/widgets/constants.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class OperationAnswerWidget extends StatelessWidget {
   final Operation operation;
